@@ -16,7 +16,7 @@ jobs:
 
     strategy:
       matrix:
-        ruby-version: ["3.3", "3.4", "4.0"]
+        ruby-version: ["3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7.0.1
@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1.349.0
+        uses: ruby/setup-ruby@v1.350.0
         with:
           ruby-version: ${{ matrix.ruby-version }}
           bundler-cache: true
